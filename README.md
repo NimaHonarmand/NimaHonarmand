@@ -28,7 +28,7 @@ My undergraduate research focuses on reliability-aware computation offloading an
 
 ## Selected Academic Projects
 
-- **Reinforcement Learning for Real-Time Scheduling** — Application of reinforcement learning to scheduling problems in real-time computing environments.
+- **[Real-Time RL Scheduling](https://github.com/NimaHonarmand/Real-Time-RL-Scheduling)** — Power-aware multicore real-time scheduling using Genetic Algorithms and Double DQN, with reproducible experiments, scientific corrections, and regression testing.
 - **Word2Vec from Scratch** — From-scratch implementation of a Word2Vec model for learning distributed word representations.
 - **C-Minus Compiler** — Implementation of lexical analysis and parsing components for the C-Minus language.
 - **Music Genre Classification** — Machine learning-based multi-class music genre classification.
