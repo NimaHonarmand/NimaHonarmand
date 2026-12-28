@@ -30,7 +30,7 @@ My undergraduate research focuses on reliability-aware computation offloading an
 
 - **[Real-Time RL Scheduling](https://github.com/NimaHonarmand/Real-Time-RL-Scheduling)** — Power-aware multicore real-time scheduling using Genetic Algorithms and Double DQN, with reproducible experiments, scientific corrections, and regression testing.
 - **Word2Vec from Scratch** — From-scratch implementation of a Word2Vec model for learning distributed word representations.
-- **C-Minus Compiler** — Implementation of lexical analysis and parsing components for the C-Minus language.
+- **[C-Minus Compiler Front End](https://github.com/NimaHonarmand/C-Minus-Compiler)** — A handwritten compiler front end in Python featuring lexical analysis, predictive recursive-descent parsing, FIRST/FOLLOW-based error recovery, and a validated 74-test regression suite.
 - **Music Genre Classification** — Machine learning-based multi-class music genre classification.
 
 ## Education and Teaching
